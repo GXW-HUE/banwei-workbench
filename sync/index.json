@@ -146,6 +146,19 @@
       "sourceFile": {
         "fileId": "file_1795089912639_nhxvkv"
       }
+    },
+    {
+      "weekNum": "第12周",
+      "dateRange": "",
+      "study": "",
+      "discipline": "",
+      "hygiene": "",
+      "issues": "",
+      "measures": "周 分 析\n\n班 级\n\n机电一体化2503\n\n周 12次\n\n2026-2027学年第一学期\n\n第12周\n\n学风情况\n\n第十二周恰逢学期过半，班级以“复盘前半程、规划后半程”为主线开展阶段性学习总结。各小组依据期中测验情况与实训任务完成度，逐人梳理前半学期的课堂听讲、作业质量与技能掌握情况，列出薄弱环节并形成后半程改进打算。本个别同学仍存在复习计划执行不到位、理论课注意力分散的现象，已通过班委结对提醒加以督促。后续将按月跟踪复盘落实成效，把总结转化为具体行动。\n\n\n\n思想舆情\n\n学期过半，班级思想状态总体平稳。班会上组织“这半学期收获了什么”交流，同学们结合专业学习与竞赛备赛谈认识、找差距，普遍认识到后半学期课程难度上升、考证与备赛任务叠加，主动调整了阶段目标。线上交流文明守纪，未出现不当言论和负面情绪集中表达。技能提升与证书备考动员持续推进，比学赶超的氛围较前期更实。后续将通过日常谈心和主题班团活动掌握思想动态，防止松懈情绪蔓延。\n\n矛盾排查\n\n第十二周矛盾排查依托“班委—寝室长”网格常态化推进。针对学期过半作息松动、内务标准有所回落的实际，重点复查熄灯后作息、宿舍用电安全和卫生打扫三项内容，前期整改问题保持稳定，未见反弹。同学日常交往融洽，仅有个别因座位调整、实训分组搭配产生的小分歧，均已现场沟通解决。排查台账记录完整，未发现重大矛盾纠纷和安全隐患，班级环境安定有序。\n\n心理健康\n\n第十二周学生心理状况总体平稳，未出现异常情况。期中复盘后，部分同学因成绩与预期存在落差出现短暂失落，心理委员与班委采取就近谈心、。\n\n其他情况\n\n\n\n\n\n",
+      "id": "imp_1795860258036_ad4yvd",
+      "sourceFile": {
+        "fileId": "file_1795860258035_w0xdd0"
+      }
     }
   ],
   "monthly": [
@@ -918,6 +931,27 @@
   "leave": [],
   "absence": [],
   "_files": [
+    {
+      "name": "机电一体化2503第12周周分析.docx",
+      "module": "weekly",
+      "moduleTitle": "周分析",
+      "type": "word",
+      "label": "Word 文档",
+      "icon": "📄",
+      "recordCount": 1,
+      "isAttachment": true,
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 13978,
+      "id": "file_1795860258035_w0xdd0",
+      "createdAt": "2026-11-28T10:04:18.035Z",
+      "hasContent": true,
+      "contentChars": 18640,
+      "contentChunks": true,
+      "contentChunkCount": 1,
+      "contentLength": 18640,
+      "cloudLimited": false,
+      "contentIn": "file"
+    },
     {
       "name": "机电一体化2503班十一月排查.docx",
       "module": "monthly",
@@ -2812,7 +2846,8 @@
       "size": 214578,
       "id": "file_1791588508312",
       "createdAt": "2026-10-09T23:28:28.312Z",
-      "cloudLimited": true
+      "cloudLimited": true,
+      "contentIn": "data"
     },
     {
       "name": "安全第一课；安全 收心 明纪 勤学.docx",
@@ -2850,7 +2885,8 @@
       "createdAt": "2026-10-11T01:41:45.367Z",
       "hasContent": true,
       "contentChars": 191956,
-      "cloudLimited": true
+      "cloudLimited": true,
+      "contentIn": "data"
     }
   ],
   "_deleted": {
