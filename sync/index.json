@@ -2911,14 +2911,14 @@
       "recordCount": 1,
       "isAttachment": true,
       "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-      "size": 12279,
+      "size": 12268,
       "id": "file_1796604168337_ntu23x",
       "createdAt": "2026-12-07T08:42:48.337Z",
       "hasContent": true,
-      "contentChars": 16372,
+      "contentChars": 16360,
       "contentChunks": true,
       "contentChunkCount": 1,
-      "contentLength": 16372,
+      "contentLength": 16360,
       "cloudLimited": false,
       "contentIn": "file"
     }
@@ -3055,5 +3055,5 @@
     }
   },
   "_indexOnly": true,
-  "lastModified": "2026-12-07T00:43:17.755Z"
+  "lastModified": "2026-12-07T00:44:38.%3fZ"
 }
