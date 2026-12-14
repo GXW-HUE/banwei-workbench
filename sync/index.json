@@ -172,6 +172,19 @@
       "sourceFile": {
         "fileId": "file_1796604168337_ntu23x"
       }
+    },
+    {
+      "weekNum": "第14周",
+      "dateRange": "",
+      "study": "",
+      "discipline": "",
+      "hygiene": "",
+      "issues": "",
+      "measures": "周 分 析\n\n班 级\n\n机电一体化2503\n\n周 14次\n\n2026-2027学年第一学期\n第14周\n\n学风情况\n\n第十四周各课程陆续结课，班级进入期末复习冲刺阶段。任课教师公布考试范围与题型，班委按科目整理复习资料、组织晚自习集中答疑，同学自测互查、查漏补缺的氛围较浓。实训考核本周集中进行，多数同学能独立完成接线、调试与故障排查，个别同学操作不熟，已安排组内补练。仍有少数同学复习进度滞后，已结对提醒并跟进。\n\n思想舆情\n\n第十四周班级思想状态平稳。班会上围绕期末复习和考风考纪作了提醒，同学们对考试安排、复习重点和时间分配更清楚，备考氛围浓厚。班级群内交流文明守纪，未出现不当言论。个别同学因成绩预期出现焦虑情绪，已通过谈心疏导。后续继续以班团活动和日常谈心掌握思想动态。\n\n矛盾排查\n\n第十四周排查依托“班委—寝室长”网格开展。天气转冷，宿舍取暖用电增多，重点检查违规电器、插线板负荷和熄灯后作息，对私拉电线当场整改并登记。卫生按周评比，个别宿舍内务有所回落，已督促整理。同学相处融洽，仅复习占座、实训分组产生过小分歧，均已协调。台账完整，未发现重大纠纷和安全隐患。\n\n心理健康\n\n第十四周学生心理状况平稳。对重点关注同学保持每周谈心，记录情绪与睡眠变化，按约定跟进就医咨询，一帮一同学就近陪伴，状态稳定。期末考试临近，部分同学出现紧张、失眠，心理委员组织了一次减压交流，引导合理安排复习、保证作息。暂无异常，考试周将加密关注，有波动及时上报并联系家长。\n\n其他情况\n\n",
+      "id": "imp_1797215713381_v4cphz",
+      "sourceFile": {
+        "fileId": "file_1797215713380_v4cphz"
+      }
     }
   ],
   "monthly": [
@@ -2921,6 +2934,27 @@
       "contentLength": 16136,
       "cloudLimited": false,
       "contentIn": "file"
+    },
+    {
+      "name": "机电一体化2503第14周周分析.docx",
+      "module": "weekly",
+      "moduleTitle": "周分析",
+      "type": "word",
+      "label": "Word 文档",
+      "icon": "📄",
+      "recordCount": 1,
+      "isAttachment": true,
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 12127,
+      "id": "file_1797215713380_v4cphz",
+      "createdAt": "2026-12-14T02:35:13.381Z",
+      "hasContent": true,
+      "contentChars": 16172,
+      "contentChunks": true,
+      "contentChunkCount": 1,
+      "contentLength": 16172,
+      "cloudLimited": false,
+      "contentIn": "file"
     }
   ],
   "_deleted": {
@@ -2963,5 +2997,6 @@
       "imp_1792120617316_rvczub": 1794479566879
     }
   },
-  "_indexOnly": true
+  "_indexOnly": true,
+  "lastModified": "2026-12-14T02:35:13.381Z"
 }
