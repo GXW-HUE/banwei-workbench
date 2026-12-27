@@ -3068,19 +3068,19 @@
       "recordCount": 1,
       "isAttachment": true,
       "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-      "size": 11499,
+      "size": 11495,
       "id": "file_20261227143805805_21b4ju",
       "createdAt": "2026-12-27T14:38:05.805Z",
       "hasContent": true,
-      "contentChars": 15332,
+      "contentChars": 15328,
       "contentChunks": true,
       "contentChunkCount": 1,
-      "contentLength": 15332,
+      "contentLength": 15328,
       "cloudLimited": false,
       "contentIn": "file"
     }
   ],
   "_deleted": {},
   "_indexOnly": true,
-  "lastModified": "2026-12-27T14:38:05.805Z"
+  "lastModified": "2026-12-27T14:47:27.393Z"
 }
