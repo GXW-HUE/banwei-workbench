@@ -252,6 +252,19 @@
       "sourceFile": {
         "fileId": "file_1795091531011_lf3blu"
       }
+    },
+    {
+      "month": "12月",
+      "item": "十二月月排查",
+      "content": "",
+      "findings": "",
+      "measures": "",
+      "responsible": "",
+      "status": "已整改",
+      "id": "imp_2026122714380_21b4ju",
+      "sourceFile": {
+        "fileId": "file_20261227143805805_21b4ju"
+      }
     }
   ],
   "talk": [
@@ -3044,9 +3057,30 @@
       "contentLength": 16232,
       "cloudLimited": false,
       "contentIn": "file"
+    },
+    {
+      "name": "机电一体化2503班十二月月排查.docx",
+      "module": "monthly",
+      "moduleTitle": "月排查",
+      "type": "word",
+      "label": "Word 文档",
+      "icon": "📄",
+      "recordCount": 1,
+      "isAttachment": true,
+      "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 11499,
+      "id": "file_20261227143805805_21b4ju",
+      "createdAt": "2026-12-27T14:38:05.805Z",
+      "hasContent": true,
+      "contentChars": 15332,
+      "contentChunks": true,
+      "contentChunkCount": 1,
+      "contentLength": 15332,
+      "cloudLimited": false,
+      "contentIn": "file"
     }
   ],
   "_deleted": {},
   "_indexOnly": true,
-  "lastModified": "2026-12-27T11:28:49.997Z"
+  "lastModified": "2026-12-27T14:38:05.805Z"
 }
